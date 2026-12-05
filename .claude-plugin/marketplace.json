@@ -9,8 +9,8 @@
     {
       "name": "event-enquiry-replies",
       "source": {
-        "source": "github",
-        "repo": "ArvtekEarn/event-enquiry-replies"
+        "source": "url",
+        "url": "https://github.com/ArvtekEarn/event-enquiry-replies.git"
       },
       "description": "Fast, accurate replies to wedding and event enquiries for European venues and vendors: date and weekday check against booked dates or .ics, quote maths, scam flags, reply in FR/NL/DE/EN/IT/ES.",
       "category": "small-business",
@@ -28,8 +28,8 @@
     {
       "name": "malt-replies",
       "source": {
-        "source": "github",
-        "repo": "ArvtekEarn/malt-replies"
+        "source": "url",
+        "url": "https://github.com/ArvtekEarn/malt-replies.git"
       },
       "description": "Draft replies, quotes and follow-ups to client requests on Malt, in the client's language (FR, EN, ES, DE, NL, IT), with off-platform and scam flags and Malt fee maths. Unofficial.",
       "category": "freelance",
@@ -47,8 +47,8 @@
     {
       "name": "codeur-offres",
       "source": {
-        "source": "github",
-        "repo": "ArvtekEarn/codeur-offres"
+        "source": "url",
+        "url": "https://github.com/ArvtekEarn/codeur-offres.git"
       },
       "description": "Bid-or-skip triage for Codeur.com projects and a French offer draft (message, price, delay), with scam, off-platform and disguised job-post flags and commission maths. Unofficial.",
       "category": "freelance",
@@ -65,8 +65,8 @@
     {
       "name": "workana-propuestas",
       "source": {
-        "source": "github",
-        "repo": "ArvtekEarn/workana-propuestas"
+        "source": "url",
+        "url": "https://github.com/ArvtekEarn/workana-propuestas.git"
       },
       "description": "Bid-or-skip triage for Workana projects and a Spanish or Portuguese proposal, with plan contacts and delay, client record, scam flags and tiered commission maths. Unofficial.",
       "category": "freelance",
@@ -84,8 +84,8 @@
     {
       "name": "prelaunch-check",
       "source": {
-        "source": "github",
-        "repo": "ArvtekEarn/prelaunch-check"
+        "source": "url",
+        "url": "https://github.com/ArvtekEarn/prelaunch-check.git"
       },
       "description": "Outside-view security check of a deployed AI-built web app before launch: leaked keys in bundles, open Supabase/Firebase, exposed .env/.git, CORS, headers. Then finds the cause in the repo and proposes fixes.",
       "category": "security",
@@ -103,8 +103,8 @@
     {
       "name": "eufte-coach",
       "source": {
-        "source": "github",
-        "repo": "ArvtekEarn/eufte-coach"
+        "source": "url",
+        "url": "https://github.com/ArvtekEarn/eufte-coach.git"
       },
       "description": "Practise and mark the EPSO written test (EUFTE): practice assignments from EU sources, marking on the five official criteria, and a style checker. EN, FR, DE. Unofficial.",
       "category": "careers",
