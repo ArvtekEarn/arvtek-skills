@@ -4,7 +4,7 @@
     "name": "ArvtekEarn",
     "url": "https://github.com/ArvtekEarn"
   },
-  "description": "Free, MIT-licensed Claude skills for European freelancers, small businesses and EU job candidates: proposal triage for Malt, Codeur.com and Workana, wedding/event enquiry replies, an EPSO written-test coach, and a pre-launch security check for AI-built apps.",
+  "description": "Free, MIT-licensed Claude skills for European freelancers, small businesses and EU job candidates: proposal triage for Malt, Codeur.com and Workana, wedding/event enquiry replies, an EPSO written-test coach, a pre-launch security check for AI-built apps, and a pre-delivery QC check for DaVinci Resolve Studio.",
   "plugins": [
     {
       "name": "event-enquiry-replies",
@@ -117,6 +117,24 @@
       ],
       "license": "MIT",
       "homepage": "https://github.com/ArvtekEarn/eufte-coach"
+    },
+    {
+      "name": "resolve-delivery-qc",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ArvtekEarn/resolve-delivery-qc.git"
+      },
+      "description": "Pre-delivery QC for DaVinci Resolve Studio timelines (offline media, black gaps, flash frames, disabled clips, review markers) and loudness / true-peak check of the render. Read-only by default, never deletes.",
+      "category": "video",
+      "keywords": [
+        "davinci-resolve",
+        "video-editing",
+        "qc",
+        "loudness",
+        "ebu-r128"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/ArvtekEarn/resolve-delivery-qc"
     }
   ]
 }
